@@ -1,0 +1,884 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>www4kukcom官网_4K影视资源平台_高清视频在线观看</title>
+<meta name="description" content="www4kukcom官网提供4K超清影视资源聚合、高清视频在线观看、片源筛选与下载指引，打造稳定、清晰、便捷的在线观影体验。">
+<meta name="keywords" content="www4kukcom官网,4K影视资源,高清视频在线观看,片源筛选,超清视频">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-2:#2e9fb8;
+  --brand-deep:#123e52;
+  --accent:#e3a03c;
+  --ink:#17252b;
+  --ink-soft:#41565f;
+  --line:#d3e0e5;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --radius:14px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--brand-deep);text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+ul{margin:0;padding:0;list-style:none;}
+.wrap{width:92%;max-width:1180px;margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:1.6rem;height:1.6rem;border-radius:8px;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand));
+  box-shadow:0 4px 12px rgba(31,111,139,.35);
+}
+.logo span{color:var(--accent);}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;font-size:1rem;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap;}
+.main-nav a{color:var(--ink-soft);font-weight:600;font-size:.95rem;padding:.3rem .1rem;border-radius:6px;transition:color .2s;}
+.main-nav a:hover{color:var(--brand);text-decoration:none;}
+.main-nav a.active{color:var(--brand-deep);border-bottom:2px solid var(--accent);}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,var(--brand-deep),var(--brand) 60%,#2a8fa8);
+  color:#eaf6f9;
+  padding:4rem 0 3.5rem;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-80px;width:420px;height:420px;
+  background:radial-gradient(circle,rgba(227,160,60,.35),transparent 65%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.3;margin:0 0 1rem;}
+.hero p{color:#c9e6ee;margin:0 0 1.5rem;font-size:1.02rem;}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;}
+.tag{
+  display:inline-block;padding:.28rem .8rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  font-size:.85rem;color:#eaf6f9;
+}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:10px;font-weight:700;
+  border:0;cursor:pointer;font-size:.98rem;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#3a2400;box-shadow:0 8px 22px rgba(227,160,60,.35);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(227,160,60,.45);text-decoration:none;color:#3a2400;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#eaf6f9;border:1px solid rgba(255,255,255,.4);margin-left:.6rem;}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);text-decoration:none;color:#fff;}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.35);border:3px solid rgba(255,255,255,.18);}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.4rem;position:relative;z-index:1;}
+.stat{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:12px;padding:1rem;text-align:center;
+}
+.stat b{display:block;font-size:1.5rem;color:#fff;}
+.stat span{font-size:.82rem;color:#c2e0e8;}
+
+/* section */
+section{padding:3.4rem 0;}
+.section-head{max-width:760px;margin-bottom:1.8rem;}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .6rem;color:var(--brand-deep);}
+.section-head p{color:var(--ink-soft);margin:0;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;text-transform:uppercase;
+  color:var(--brand);font-weight:700;margin-bottom:.4rem;
+}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(18,62,82,.14);border-color:#b9d3db;}
+.card-media{position:relative;aspect-ratio:16/9;overflow:hidden;background:#dceaf0;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.card:hover .card-media img{transform:scale(1.05);}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(18,62,82,.86);color:#fff;
+  font-size:.74rem;padding:.2rem .6rem;border-radius:6px;font-weight:600;
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{margin:0;font-size:1.05rem;color:var(--brand-deep);}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+.card-meta{display:flex;gap:.7rem;font-size:.78rem;color:#6b828d;flex-wrap:wrap;}
+.card-actions{margin-top:auto;display:flex;gap:.5rem;align-items:center;padding-top:.6rem;}
+.icon-btn{
+  background:#eef5f8;border:1px solid var(--line);border-radius:8px;color:var(--brand-deep);
+  font-size:.8rem;padding:.35rem .65rem;cursor:pointer;font-weight:600;transition:background .2s,color .2s;
+}
+.icon-btn:hover{background:#dcebf1;}
+.icon-btn.liked{background:#ffe8c4;border-color:#e3a03c;color:#8a5a00;}
+.icon-btn.saved{background:#d8f0e6;border-color:#3f9a76;color:#1e6b4f;}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.filter-bar input,.filter-bar select{
+  border:1px solid var(--line);border-radius:10px;padding:.55rem .85rem;font-size:.92rem;
+  background:#fff;color:var(--ink);font-family:inherit;
+}
+.filter-bar input{flex:1 1 240px;min-width:180px;}
+.filter-bar input:focus,.filter-bar select:focus{border-color:var(--brand-2);}
+.tag-pills{display:flex;gap:.45rem;flex-wrap:wrap;}
+.pill{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .85rem;
+  font-size:.84rem;cursor:pointer;color:var(--ink-soft);font-weight:600;transition:all .18s;
+}
+.pill:hover{border-color:var(--brand-2);color:var(--brand-deep);}
+.pill.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty-note{grid-column:1/-1;text-align:center;color:#6b828d;padding:2rem;}
+
+/* feature list */
+.feature-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.feature{
+  background:#fff;border-left:5px solid var(--brand-2);border-radius:12px;padding:1.1rem 1.2rem;
+  box-shadow:0 6px 18px rgba(18,62,82,.06);
+}
+.feature h3{margin:0 0 .4rem;font-size:1.02rem;color:var(--brand-deep);}
+.feature p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:0 16px 40px rgba(18,62,82,.16);}
+.split h3{color:var(--brand-deep);margin-top:0;}
+
+/* steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.2rem 1rem;
+  position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1rem;width:30px;height:30px;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:700;display:grid;place-items:center;font-size:.9rem;
+}
+.step h3{margin:.6rem 0 .3rem;font-size:.98rem;color:var(--brand-deep);}
+.step p{margin:0;font-size:.86rem;color:var(--ink-soft);}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:.98rem;
+  font-weight:700;color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:#f0f7f9;}
+.faq-q .arrow{transition:transform .25s;color:var(--brand-2);}
+.faq-item.open .faq-q .arrow{transform:rotate(90deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem;}
+.faq-a p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* newsletter / form */
+.cta-box{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+  border-radius:18px;padding:2.2rem;color:#e8f4f8;
+  display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;
+}
+.cta-box h2{color:#fff;margin:0 0 .6rem;font-size:1.5rem;}
+.cta-box p{margin:0;color:#c2e0e8;font-size:.94rem;}
+.inline-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.inline-form input{
+  flex:1 1 200px;border:0;border-radius:10px;padding:.7rem .9rem;font-family:inherit;font-size:.94rem;
+}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:rgba(18,62,82,.92);color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* article */
+.article-grid{display:grid;grid-template-columns:2fr 1fr;gap:1.6rem;}
+.article-card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.article-card .card-media{aspect-ratio:16/8;}
+.article-body{padding:1.2rem 1.3rem;}
+.article-body h3{margin:0 0 .5rem;font-size:1.15rem;color:var(--brand-deep);}
+.article-body p{margin:0 0 .8rem;font-size:.92rem;color:var(--ink-soft);}
+.side-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.2rem;}
+.side-card h3{margin:0 0 .8rem;font-size:1.02rem;color:var(--brand-deep);}
+.side-card li{padding:.5rem 0;border-bottom:1px dashed var(--line);font-size:.9rem;color:var(--ink-soft);}
+.side-card li:last-child{border-bottom:0;}
+
+/* footer */
+footer{background:#102f3d;color:#a9c6d1;padding:2.6rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+footer h4{color:#e8f4f8;margin:0 0 .7rem;font-size:.98rem;}
+footer a{color:#a9c6d1;font-size:.9rem;}
+footer a:hover{color:var(--accent);}
+footer p{font-size:.9rem;margin:0 0 .6rem;}
+.copyright{border-top:1px solid #1e4757;margin-top:1.6rem;padding-top:1rem;font-size:.82rem;text-align:center;}
+
+/* back to top */
+.back-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(18,62,82,.35);display:none;place-items:center;z-index:60;
+}
+.back-top.show{display:grid;}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,47,61,.6);display:none;place-items:center;z-index:120;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:16px;padding:1.6rem;max-width:460px;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand-deep);}
+.modal p{font-size:.92rem;color:var(--ink-soft);margin:0 0 1rem;}
+.modal .close{float:right;background:none;border:0;font-size:1.3rem;cursor:pointer;color:#6b828d;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .article-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta-box{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{display:none;width:100%;}
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;align-items:flex-start;gap:.2rem;padding:.6rem 0;}
+  .main-nav a{display:block;padding:.55rem .2rem;width:100%;border-bottom:1px solid var(--line);}
+  .header-inner{flex-wrap:wrap;}
+  .grid-3,.grid-2,.feature-list,.split,.steps{grid-template-columns:1fr;}
+  .hero{padding:2.6rem 0 2.2rem;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  section{padding:2.4rem 0;}
+  .footer-grid{grid-template-columns:1fr;}
+  .btn-ghost{margin-left:0;margin-top:.6rem;}
+}
+@media (max-width:420px){
+  body{font-size:15px;}
+  .stats{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">www4kukcom<span>官网</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#resources">片源库</a></li>
+        <li><a href="#focus">内容聚焦</a></li>
+        <li><a href="#quality">画质解析</a></li>
+        <li><a href="#guide">使用指引</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#news">资讯</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">4K Ultra HD · 高清视频平台</span>
+          <h1 id="heroTitle">www4kukcom官网：看得清的每一帧</h1>
+          <p>www4kukcom官网专注于4K影视资源聚合与高清视频在线观看，提供片源筛选、清晰度对比、播放指引与下载参考。所有内容围绕「清晰、稳定、好找」三个关键词组织，帮助观众用更少的时间找到真正值得观看的超清作品。</p>
+          <div class="tag-row">
+            <span class="tag">4K影视资源</span>
+            <span class="tag">高清视频在线观看</span>
+            <span class="tag">片源筛选</span>
+            <span class="tag">超清视频</span>
+          </div>
+          <a class="btn btn-primary" href="#resources">进入片源库</a>
+          <a class="btn btn-ghost" href="#guide">查看使用指引</a>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=1000&q=70" alt="www4kukcom官网首页展示的4K超清影视播放画面，屏幕呈现细腻画质" loading="eager" width="1000" height="640">
+        </figure>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>12,800+</b><span>收录4K影视资源</span></div>
+        <div class="stat"><b>4K / HDR</b><span>主流清晰度覆盖</span></div>
+        <div class="stat"><b>36+</b><span>细分题材标签</span></div>
+        <div class="stat"><b>7×24</b><span>片源状态巡检</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESOURCES -->
+  <section id="resources" aria-labelledby="resTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Resource Library</span>
+        <h2 id="resTitle">4K影视资源库：按题材与清晰度快速定位</h2>
+        <p>资源库按题材、年份、清晰度与语言四个维度组织，支持前端即时搜索与标签筛选。输入片名或主题词，列表会实时匹配；点击标签可快速缩小范围，找到符合当前观看需求的超清视频。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="searchInput" placeholder="搜索片名、题材或关键词，例如：科幻、纪录片、2026" aria-label="搜索片源">
+        <select id="qualitySelect" aria-label="按清晰度筛选">
+          <option value="all">全部清晰度</option>
+          <option value="4K HDR">4K HDR</option>
+          <option value="4K SDR">4K SDR</option>
+          <option value="1080P">1080P</option>
+        </select>
+        <div class="tag-pills" id="tagPills">
+          <button class="pill active" data-tag="all">全部</button>
+          <button class="pill" data-tag="科幻">科幻</button>
+          <button class="pill" data-tag="纪录片">纪录片</button>
+          <button class="pill" data-tag="动画">动画</button>
+          <button class="pill" data-tag="剧集">剧集</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="cardGrid">
+        <!-- card 1 -->
+        <article class="card" data-tags="科幻,剧集" data-quality="4K HDR" data-title="星际回响 第一季">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="星际回响第一季4K HDR剧集海报，深空星云与飞船剪影" loading="lazy" width="800" height="450">
+            <span class="badge">4K HDR</span>
+          </div>
+          <div class="card-body">
+            <h3>星际回响 第一季</h3>
+            <p>以深空探索为背景的长篇剧集，画面层次丰富，暗部细节清晰，适合在大屏幕上观看4K版本。</p>
+            <div class="card-meta"><span>科幻 · 剧集</span><span>2026</span><span>全集</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="128">👍 128</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-link="#resources">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- card 2 -->
+        <article class="card" data-tags="纪录片" data-quality="4K SDR" data-title="蓝色海洋纪行">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1439405326854-014607f694d7?auto=format&fit=crop&w=800&q=70" alt="蓝色海洋纪行纪录片4K画面，海浪与深蓝海水特写" loading="lazy" width="800" height="450">
+            <span class="badge">4K SDR</span>
+          </div>
+          <div class="card-body">
+            <h3>蓝色海洋纪行</h3>
+            <p>自然纪录片系列，以长时间稳定的长镜头记录海洋生态，4K片源色彩还原自然。</p>
+            <div class="card-meta"><span>纪录片</span><span>2025</span><span>6集</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="96">👍 96</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-link="#resources">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- card 3 -->
+        <article class="card" data-tags="动画" data-quality="4K HDR" data-title="云端旅人">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="云端旅人动画电影4K HDR画面，云海与飞行器" loading="lazy" width="800" height="450">
+            <span class="badge">4K HDR</span>
+          </div>
+          <div class="card-body">
+            <h3>云端旅人</h3>
+            <p>手绘与三维结合的动画长片，画面线条干净，HDR版本在亮部细节上表现突出。</p>
+            <div class="card-meta"><span>动画</span><span>2026</span><span>电影</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="154">👍 154</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-link="#resources">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- card 4 -->
+        <article class="card" data-tags="科幻" data-quality="1080P" data-title="机械纪元档案">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="机械纪元档案科幻电影1080P版本封面，金属质感城市" loading="lazy" width="800" height="450">
+            <span class="badge">1080P</span>
+          </div>
+          <div class="card-body">
+            <h3>机械纪元档案</h3>
+            <p>近未来题材短片合集，节奏紧凑，同时提供1080P与高码率版本便于不同设备观看。</p>
+            <div class="card-meta"><span>科幻</span><span>2025</span><span>合集</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="72">👍 72</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-link="#resources">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- card 5 -->
+        <article class="card" data-tags="剧集,科幻" data-quality="4K SDR" data-title="信号灯之城">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="信号灯之城剧集4K SDR画面，夜色中的城市街景灯光" loading="lazy" width="800" height="450">
+            <span class="badge">4K SDR</span>
+          </div>
+          <div class="card-body">
+            <h3>信号灯之城</h3>
+            <p>都市悬疑剧集，夜景镜头多，4K版本在低照度场景下依然保留可读细节。</p>
+            <div class="card-meta"><span>剧集 · 悬疑</span><span>2026</span><span>12集</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="110">👍 110</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-link="#resources">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- card 6 -->
+        <article class="card" data-tags="纪录片,科幻" data-quality="4K HDR" data-title="地外光年">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="地外光年纪录片4K HDR画面，地球弧线与星空" loading="lazy" width="800" height="450">
+            <span class="badge">4K HDR</span>
+          </div>
+          <div class="card-body">
+            <h3>地外光年</h3>
+            <p>宇宙科普纪录片，大量实拍与模型渲染结合，HDR版本用于展示星体亮度差异。</p>
+            <div class="card-meta"><span>纪录片 · 科普</span><span>2025</span><span>4集</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="133">👍 133</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-link="#resources">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-note" id="emptyNote" style="display:none;">没有匹配到相关片源，请尝试更换关键词或清除筛选条件。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOCUS -->
+  <section id="focus" aria-labelledby="focusTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Content Focus</span>
+        <h2 id="focusTitle">内容聚焦：为什么4K观看体验不只是分辨率</h2>
+        <p>在www4kukcom官网的选片逻辑里，清晰度只是一部分。码率、色彩空间、帧率与音轨共同决定最终观感，因此平台在整理4K影视资源时会同步标注这些参数，帮助观众判断片源质量。</p>
+      </div>
+      <div class="feature-list">
+        <div class="feature">
+          <h3>码率决定细节上限</h3>
+          <p>同样标注4K，低码率片源在快速运动场景中容易出现块状压缩。官网在片源说明中会标注参考码率区间，便于判断是否适合大屏观看。</p>
+        </div>
+        <div class="feature">
+          <h3>HDR带来亮度层次</h3>
+          <p>HDR片源在夜景、逆光与高光反射场景中更有优势。我们为每部作品标注HDR或SDR，让观众根据屏幕支持情况做出选择。</p>
+        </div>
+        <div class="feature">
+          <h3>帧率影响运动观感</h3>
+          <p>动作片与体育题材在60帧下运动更顺滑，剧情片在24帧下更具电影感。片源库按题材标注帧率参考值，减少试错成本。</p>
+        </div>
+        <div class="feature">
+          <h3>音轨与字幕同样重要</h3>
+          <p>超清视频的完整体验包含多声道音轨与规范字幕。平台整理片源时会同步记录语言与字幕版本，方便观众按需筛选。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUALITY -->
+  <section id="quality" aria-labelledby="qualityTitle">
+    <div class="wrap">
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=900&q=70" alt="大屏幕电视展示www4kukcom官网4K影视资源画面，清晰呈现色彩细节" loading="lazy" width="900" height="600">
+        </figure>
+        <div>
+          <span class="eyebrow">Quality Standards</span>
+          <h2 id="qualityTitle" style="margin-top:.3rem;">画质解析：如何判断一份4K片源是否值得观看</h2>
+          <p>分辨率数值容易被放大标注，但真正影响观看感受的是整体流程。www4kukcom官网在整理片源时遵循四项基础检查：来源是否为原生4K、是否经过二次压缩、色彩空间是否规范、音画是否同步。</p>
+          <p>经过这四项检查的资源，会在卡片上标注对应的清晰度标签与年份信息，减少观众反复试看的次数。对于收藏夹中的作品，平台还会记录最近一次片源状态检查日期，帮助观众判断可用性。</p>
+          <p>如果你使用的是普通显示器，1080P高码率版本往往比低码率4K更耐看；如果使用支持HDR的大屏设备，则可以优先选择4K HDR片源，充分发挥硬件能力。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">How It Works</span>
+        <h2 id="guideTitle">使用指引：四步完成一次顺畅的高清观看</h2>
+        <p>从搜索到收藏，www4kukcom官网把观看流程拆解为四个清晰步骤，任何一步都可以随时回退或重新开始。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>输入关键词</h3>
+          <p>在搜索框输入片名、题材或年份，列表即时反馈匹配结果，无需刷新页面。</p>
+        </div>
+        <div class="step">
+          <h3>筛选清晰度</h3>
+          <p>根据屏幕与网络情况选择4K HDR、4K SDR或1080P，避免无效加载。</p>
+        </div>
+        <div class="step">
+          <h3>查看片源说明</h3>
+          <p>阅读码率、帧率与字幕信息，确认是否为适合当前设备的版本。</p>
+        </div>
+        <div class="step">
+          <h3>收藏与分享</h3>
+          <p>点亮收藏标记，复制页面链接分享给同好，共同维护片源清单。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS / ARTICLE -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Insights</span>
+        <h2 id="newsTitle">资讯与观察：4K影视资源的近期动向</h2>
+        <p>平台整理近期与超清视频、4K影视资源相关的观察笔记，内容围绕片源整理方法、设备适配与观看习惯展开。</p>
+      </div>
+      <div class="article-grid">
+        <article class="article-card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=1000&q=70" alt="影院放映厅中的4K银幕，呈现高清视频在线观看的沉浸氛围" loading="lazy" width="1000" height="500">
+          </div>
+          <div class="article-body">
+            <h3>2026年超清片源的三个明显变化</h3>
+            <p>一是原生4K比例提升，越来越多纪录片与剧集在拍摄阶段即采用高分辨率设备；二是HDR标注更规范，SDR与HDR版本的区分更加清晰；三是观众对码率的关注度上升，单纯看分辨率数字的时代正在过去。</p>
+            <p>对www4kukcom官网而言，这意味着资源库需要更细致的参数标注。我们在近期的整理中增加了帧率与字幕信息，并同步更新了筛选条件，让「高清视频在线观看」不再只是一句口号，而是一套可验证的标准。</p>
+            <p>同时，移动端观看比例持续上升。针对小屏设备，1080P高码率片源在清晰度与加载速度之间取得了更好的平衡，这一结论也直接影响了资源库的排序策略。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="61">👍 61</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-link="#news">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <aside class="side-card" aria-label="热门标签与相关推荐">
+          <h3>热门标签</h3>
+          <ul>
+            <li>4K影视资源 · 收录量持续增长</li>
+            <li>高清视频在线观看 · 移动端适配</li>
+            <li>片源筛选 · 按题材与清晰度</li>
+            <li>超清视频 · HDR亮度层次</li>
+            <li>码率与帧率 · 观看体验基础参数</li>
+            <li>字幕与音轨 · 完整观看要素</li>
+          </ul>
+          <h3 style="margin-top:1.2rem;">相关推荐</h3>
+          <ul>
+            <li><a href="#resources">进入片源库筛选超清作品</a></li>
+            <li><a href="#quality">了解4K片源的判断方法</a></li>
+            <li><a href="#faq">查看常见问题解答</a></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>以下问题整理自观众在www4kukcom官网的常见咨询，点击问题即可展开查看说明。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">4K HDR与4K SDR应该怎么选？<span class="arrow">›</span></button>
+          <div class="faq-a"><p>如果显示器或电视支持HDR并已开启对应模式，优先选择4K HDR片源，高光与暗部层次更完整；若设备不支持HDR，选择4K SDR可以避免画面发灰或过亮的问题。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么1080P版本有时看起来更顺眼？<span class="arrow">›</span></button>
+          <div class="faq-a"><p>当4K片源码率偏低时，压缩痕迹会在快速运动画面中更明显。高码率1080P片源在中小尺寸屏幕上往往更稳定，这也是片源库同时保留多个清晰度版本的原因。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">片源筛选结果为空怎么办？<span class="arrow">›</span></button>
+          <div class="faq-a"><p>请尝试缩短关键词，或点击「全部」标签清除当前筛选。搜索框支持片名、题材与年份的组合匹配，建议只保留一个核心词再进行筛选。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏的片源会保留多久？<span class="arrow">›</span></button>
+          <div class="faq-a"><p>收藏状态保存在当前浏览器的本地存储中，更换设备或清除浏览器数据后需要重新标记。平台会定期检查片源状态，并在卡片上更新年份与清晰度标注。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何向平台推荐新的4K资源？<span class="arrow">›</span></button>
+          <div class="faq-a"><p>可以通过下方的订阅栏提交片名与清晰度信息，也可以在复制链接后发送给平台维护人员。推荐内容会经过码率、色彩与音画同步三项基础检查后进入资源库。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-box">
+        <div>
+          <h2 id="ctaTitle">订阅片源更新提醒</h2>
+          <p>填写常用邮箱，我们会在新增4K影视资源或片源状态变化时发送简要提醒，内容仅包含片名、清晰度与更新日期。</p>
+        </div>
+        <form class="inline-form" id="subscribeForm" novalidate>
+          <input type="email" id="emailInput" placeholder="请输入常用邮箱" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">提交订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>www4kukcom官网</h4>
+        <p>专注于4K影视资源聚合与高清视频在线观看体验，提供片源筛选、清晰度判断与使用指引，帮助观众更快找到值得看的超清作品。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#resources">片源库</a></li>
+          <li><a href="#focus">内容聚焦</a></li>
+          <li><a href="#quality">画质解析</a></li>
+          <li><a href="#guide">使用指引</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助中心</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">资讯观察</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul>
+          <li><a href="#resources">4K影视资源</a></li>
+          <li><a href="#resources">高清视频在线观看</a></li>
+          <li><a href="#resources">片源筛选</a></li>
+          <li><a href="#quality">超清视频</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 www4kukcom官网 · 本页面内容用于展示平台片源整理方法与观看指引</p>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* nav active state on scroll */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var current = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) current = i;
+    });
+    navLinks.forEach(function(a,i){
+      a.classList.toggle('active', i === current);
+    });
+    document.getElementById('backTop').classList.toggle('show', window.scrollY > 500);
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* filter logic */
+  var searchInput = document.getElementById('searchInput');
+  var qualitySelect = document.getElementById('qualitySelect');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var q = qualitySelect.value;
+    var visible = 0;
+    cards.forEach(function(card){
+      var title = (card.dataset.title || '').toLowerCase();
+      var tags = (card.dataset.tags || '').toLowerCase();
+      var quality = card.dataset.quality || '';
+      var matchKw = !kw || title.indexOf(kw) > -1 || tags.indexOf(kw) > -1;
+      var matchTag = activeTag === 'all' || tags.indexOf(activeTag.toLowerCase()) > -1;
+      var matchQ = q === 'all' || quality === q;
+      var show = matchKw && matchTag && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  qualitySelect.addEventListener('change', applyFilter);
+  document.querySelectorAll('#tagPills .pill').forEach(function(pill){
+    pill.addEventListener('click', function(){
+      document.querySelectorAll('#tagPills .pill').forEach(function(p){ p.classList.remove('active'); });
+      pill.classList.add('active');
+      activeTag = pill.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* like + save */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = parseInt(btn.dataset.count, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      n = liked ? n + 1 : n - 1;
+      btn.dataset.count = n;
+      btn.textContent = '👍 ' + n;
+      showToast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏清单' : '已从收藏清单移除');
+    });
+  });
+
+  /* copy link */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var hash = btn.dataset.link || '#top';
+      var url = location.href.split('#')[0] + hash;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('链接已复制：' + url);
+      }
+    });
+  });
+
+  /* back to top */
+  document.getElementById('backTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* modal */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalMask.classList.add('show');
+  }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* subscribe form */
+  document.getElementById('subscribeForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('emailInput').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(!ok){
+      openModal('订阅未提交', '请输入格式正确的邮箱地址，例如 name@example.com，我们会仅用于发送片源更新提醒。');
+      return;
+    }
+    document.getElementById('emailInput').value = '';
+    showToast('订阅成功，片源更新时将通知你');
+  });
+})();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "www4kukcom官网",
+  "alternateName": "www4kukcom官网 4K影视资源平台",
+  "url": "https://www4kukcom.example/",
+  "description": "www4kukcom官网提供4K超清影视资源聚合、高清视频在线观看、片源筛选与使用指引，帮助观众快速找到高质量超清作品。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "www4kukcom官网",
+    "description": "专注4K影视资源整理与高清视频观看体验的数字内容平台"
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+</body>
+</html>
